@@ -1,0 +1,37 @@
+
+# 8. EDA Narrative
+
+eda_narrative = """
+The Titanic dataset contains passenger information such as age,
+gender, passenger class, ticket fare and survival status.
+
+During the analysis, I explored the dataset using Pandas.
+The describe() function provided statistical information,
+while info() helped me understand column data types and
+non-null values. I also checked missing values in each column.
+
+The analysis revealed that the Age column contains missing
+values, while the Cabin column has a large number of missing
+entries. The Embarked column also contains a few missing
+values. These missing values need attention before building
+a machine learning model.
+
+The distribution plots helped me understand numerical
+features such as Age, Fare and passenger class. The correlation
+heatmap showed relationships between numerical variables.
+Category count plots helped identify the most frequent
+categories in categorical columns.
+
+Some values in the Fare column may be unusually high
+compared to most passengers, so they should be investigated
+as possible outliers. Missing values in Age and Embarked
+should be handled appropriately. The Cabin column may need
+to be dropped or transformed because many entries are missing.
+
+Overall, EDA helped me understand the dataset, identify
+data quality issues and prepare it for further cleaning
+and machine learning.
+"""
+
+print("\n--- EDA Narrative ---")
+print(eda_narrative)
