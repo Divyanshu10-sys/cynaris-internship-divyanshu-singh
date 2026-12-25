@@ -1,0 +1,21 @@
+### 1. What is the difference between loc and iloc?
+
+`loc` is used to access rows and columns using their labels or names, whereas `iloc` is used to access them using their index positions.
+
+For example, `loc` can select a row using its index name, while `iloc` can select the first row using position `0`.
+
+### 2. When would you use merge vs join vs concat?
+
+All three are used to combine DataFrames, but they work differently.
+
+- **Merge:** I use merge when two DataFrames have a common column, like combining student details with their marks using student ID.
+- **Join:** I use join when I want to combine DataFrames based mainly on their index.
+- **Concat:** I use concat when I want to combine multiple DataFrames either vertically (one below another) or horizontally (side by side).
+
+### 3. How does groupby work internally in Pandas?
+
+GroupBy works in three main steps: Split, Apply, and Combine.
+
+First, Pandas splits the data into different groups based on a column. Then it applies an operation like sum, mean or count to each group. Finally, it combines the results into a new DataFrame or Series.
+
+For example, I can use groupby on the State column to calculate the total population for each state.
