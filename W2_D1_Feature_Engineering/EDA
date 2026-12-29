@@ -1,0 +1,17 @@
+
+# Titanic Dataset — EDA Summary
+
+## 1. Dataset Overview
+The Titanic dataset contains passenger information, including age, gender, passenger class, fare and survival status.
+
+## 2. Missing Values
+The columns with missing values were identified using isnull().sum(). Missing percentages were calculated to identify columns with more than 5% missing data.
+
+## 3. Target Variable Distribution
+The target variable is Survived, where 0 represents passengers who did not survive and 1 represents passengers who survived.
+
+## 4. Correlation Analysis
+Numerical correlations were calculated to identify relationships between passenger features and survival.
+
+## 5. Outlier Analysis
+The IQR method and boxplots were used to identify potential outliers in numerical columns such as Age and Fare.
