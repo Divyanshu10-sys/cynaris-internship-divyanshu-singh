@@ -1,0 +1,76 @@
+
+# W2D3: Feature Engineering & SMOTE
+
+## Overview
+This project implements feature engineering and SMOTE
+(Synthetic Minority Oversampling Technique) to improve
+machine learning dataset preparation.
+
+## Objectives
+- Perform exploratory data analysis.
+- Create meaningful derived features.
+- Apply numerical transformations.
+- Extract date-based features.
+- Handle missing values.
+- Identify class imbalance.
+- Apply SMOTE to balance training data.
+- Train and evaluate a Random Forest classifier.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Imbalanced-learn
+
+## Feature Engineering
+The project creates:
+1. Amount-to-balance ratio.
+2. Origin balance difference.
+3. Destination balance difference.
+4. Log-transformed numerical features.
+5. Date-based features.
+6. Text-length features.
+
+## SMOTE
+SMOTE generates synthetic minority-class samples
+to balance the training dataset.
+
+SMOTE is applied only after train-test splitting
+to prevent data leakage.
+
+SMOTENC is used when categorical features exist.
+
+## Model
+Random Forest Classifier.
+
+## Outputs
+- engineered_dataset.csv
+- balanced_dataset.csv
+- class_distribution_before.png
+- correlation_heatmap.png
+- smote_comparison.png
+- confusion_matrix.png
+- feature_importance.png
+- random_forest_model.pkl
+
+## How to Run
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run:
+
+```bash
+python src/feature_engineering.py
+```
+
+## Conclusion
+Feature engineering creates meaningful information
+from existing columns, while SMOTE addresses
+class imbalance in the training dataset.
